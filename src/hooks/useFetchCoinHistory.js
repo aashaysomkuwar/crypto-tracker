@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import currencyStore from '../state/store';
+import currencyStore from '../context/store';
 import { useQuery } from 'react-query';
 import { fetchCoinHistoricData } from '../services/fetchCoinHistoricData';
 

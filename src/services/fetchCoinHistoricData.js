@@ -1,4 +1,4 @@
-import axiosInstance from "../helpers/axiosInstance";
+import axiosInstance from "../utils/axiosInstance";
 
 export async function fetchCoinHistoricData(id, interval, days = 7, currency = 'usd') {
     try {

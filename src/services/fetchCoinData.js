@@ -1,4 +1,4 @@
-import axiosInstance from "../helpers/axiosInstance";
+import axiosInstance from "../utils/axiosInstance";
 
 export async function fetchCoinData(page = 1, currency) {
     const perPage = 20;

@@ -2,7 +2,7 @@ import Alert from "../Alert/Alert";
 import { Line } from 'react-chartjs-2';
 import { CategoryScale } from 'chart.js';
 import Chart from "chart.js/auto";
-import { chartDays } from "../../helpers/constants";
+import { chartDays } from "../../utils/constants";
 
 Chart.register(CategoryScale);
 
